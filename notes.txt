@@ -1,0 +1,9 @@
+npm init -y : for easy deployment of frontend and backend folder together
+
+firstly we will start with the apis part . 
+install a few modules : express dotenv mongoose jsonwebtoken stripe cloudinary cookie-parser bcryptjs ioredis
+install nodemon as a dev dependency
+type:module was included so as to allow import statement style
+imported data from .env file 
+
+STARTED THE AUTHENTICATION PART
