@@ -45,3 +45,6 @@ appendonly.aof
 uploads/
 public/uploads/
 tmp/
+
+
+frontend/
